@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trang Ví Dụ</title>
+  <style>
+
+    */
+    nav {
+      display: inline-block;
+      width: 80%;
+      background-color: #f0f0f0;
+      padding: 10px;
+    }
+    nav img {
+      width: 10%;
+      height: auto;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 40% 40%;
+      gap: 15px;
+      justify-content: center;
+      align-items: start;
+      row-gap: 15px;
+      margin-top: 20px;
+    }
+    .grid img {
+      width: 100%;
+      height: auto;
+    }
+    .flex {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 10px;
+      margin-top: 20px;
+    }
+    a.skip-link {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 5px 10px;
+      background-color: #007acc;
+      color: white;
+      text-decoration: none;
+      border-radius: 3px;
+    }
+    a.skip-link:focus {
+      outline: 2px solid #ff0;
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Chuyển đến Nội dung chính</a>
+  <nav>
+    <img src="logo.png" alt="Logo" />
+  </nav>
+  <main id="main-content">
+    <h1>Tiêu đề chính</h1>
+    <div class="grid">
+      <img src="image1.jpg" alt="Hình 1" />
+      <img src="image2.jpg" alt="Hình 2" />
+    </div>
+    <div class="flex">
+      <div class="item">Phần tử 1</div>
+      <div class="item">Phần tử 2</div>
+      <div class="item">Phần tử 3</div>
+    </div>
+  </main>
+</body>
+</html>
